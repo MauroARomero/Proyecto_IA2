@@ -25,6 +25,5 @@ Las imágenes se clasifican en 4 categorías principales[cite: 16]:
 ### Base de Datos
 Se utilizó el dataset público **OCT2017 (Kermany et al.)**, el cual cuenta con un robusto conjunto de **83,484 imágenes de entrenamiento**.
 
-[Dataset](https://www.kaggle.com/datasets/paultimothymooney/kermany201)
-
+[Dataset](https://www.kaggle.com/datasets/paultimothymooney/kermany2018)
 
